@@ -1,0 +1,116 @@
+/* Base typography and colour-name page background */
+body {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0;
+  color: #2c1e16;
+  background-color: beige;
+}
+
+main {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+/* Header with ID selector and rgb() background */
+#site-header {
+  background-color: rgb(62, 39, 35);
+  color: #fff8f0;
+  text-align: center;
+  padding: 28px 20px;
+}
+
+#site-header p {
+  margin: 8px 0 0;
+}
+
+/* Headings (rem, px letter spacing, right-aligned dotted underline) */
+h1 {
+  font-size: 3rem;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+h2 {
+  text-align: right;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  color: #4a2c1d;
+  margin-top: 32px;
+}
+
+h3 {
+  color: #1f3a5f;
+  margin-top: 0;
+}
+
+/* Book cards side by side with class selector and box model */
+.book-card {
+  display: inline-block;
+  vertical-align: top;
+  box-sizing: border-box;
+  width: 30%;
+  border: 3px dashed #7c2d12;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 10px;
+  background-color: #fffdf7;
+}
+
+.book-card p {
+  margin-bottom: 0;
+}
+
+/* Book prices using hsl() */
+.book-card b {
+  color: hsl(145, 63%, 28%);
+}
+
+/* Buttons with em padding, border, rounded corners, and hover swap */
+#actions {
+  text-align: center;
+  margin: 24px 0;
+}
+
+.store-btn {
+  padding: 0.6em 1.2em;
+  margin: 0 8px;
+  border: 2px solid #5c3a21;
+  border-radius: 8px;
+  background-color: #5c3a21;
+  color: #fff8f0;
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.store-btn:hover {
+  background-color: #fff8f0;
+  color: #5c3a21;
+}
+
+/* Contact list with square bullets and 10px spacing */
+.contact-list {
+  list-style-type: square;
+  padding-left: 24px;
+}
+
+.contact-list li {
+  margin-bottom: 10px;
+}
+
+/* Icon spacing */
+.book-card h3 i,
+.contact-list i {
+  margin-right: 6px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 16px;
+  margin-top: 32px;
+  background-color: #e6dac3;
+}
